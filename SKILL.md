@@ -1,6 +1,6 @@
 ---
 name: project-roadmap-blueprint
-description: Create and maintain a living project roadmap for AI-assisted software work. Use as the primary planning skill when initializing a project, deciding what to do next, adding or reprioritizing work, opening or closing tasks, tracking dependencies and blockers, or recovering context. Organize work into sections, categories, subcategories, milestones, tasks, and subtasks; keep the roadmap synchronized with project documentation and verified implementation without requiring a particular tool, format, language, or framework.
+description: Create and maintain a living project roadmap for AI-assisted software work. Use for explicit roadmap or backlog requests, project-wide prioritization, dependencies, milestones, task lifecycle, and recovery of planned work. Reuse an existing planning source and keep its status aligned with evidence. Do not create a roadmap or change unrelated task states merely to complete a small, self-contained request.
 ---
 
 # Project Roadmap Blueprint
@@ -19,7 +19,7 @@ Inspect the repository and existing planning material before creating or changin
 - check the current branch, diff, tests, and recent relevant history when available;
 - preserve an established source of truth instead of creating a competing roadmap file.
 
-If no roadmap exists, create the smallest useful one in the project's established documentation location. Prefer a root `ROADMAP.md` when no equivalent exists. Do not create a roadmap just to duplicate an issue tracker; document the relationship and keep one authoritative status source.
+If the request needs a roadmap and none exists, create the smallest useful one in the project's established documentation location. Prefer a root `ROADMAP.md` when no equivalent exists and project conventions allow it. Do not create a roadmap for a self-contained request or just to duplicate an issue tracker; keep one authoritative status source.
 
 ## 2. Use a navigable hierarchy
 
