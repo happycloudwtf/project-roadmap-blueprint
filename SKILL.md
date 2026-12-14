@@ -104,7 +104,7 @@ During work, update the roadmap in the same slice as meaningful progress:
 2. when scope changes, split or revise the item and record why rather than hiding the change in prose;
 3. when blocked, use `blocked`, name the missing decision/dependency, and add the unblocking action;
 4. after implementation, update status, evidence, links, and remaining work;
-5. close only after the narrowest relevant tests, checks, review, and documentation updates pass or their limitations are recorded.
+5. close only after required acceptance criteria have passing evidence or are explicitly waived by their authorized owner. If evidence is missing, keep the item `in-review` or `blocked` and name the missing check and owner. Record optional limitations separately; recording a limitation does not satisfy a required criterion.
 
 Link to exact project files and relevant specialized `SKILL.md` documents. Keep decisions, commands/results, unresolved questions, and the next action in the project's existing issue, plan, PR, or roadmap record. Do not paste transient chat summaries into the roadmap. Keep the roadmap navigational; put detailed requirements, architecture, API, data, security, and operational contracts in their authoritative documents.
 
