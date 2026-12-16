@@ -9,6 +9,8 @@ Treat the roadmap as the project's navigational source of truth for planned work
 
 This skill is the primary planning and coordination layer. It does not replace specialized skills: route structure questions to Codebase, implementation slices to Feature, contracts to API Contract, and so on. Companion links are navigation, not automatic dependencies.
 
+When planning reveals the same bounded maintenance action is recurring, consult [Project Automation](https://github.com/happycloudwtf/project-automation-blueprint/blob/main/SKILL.md) to assess a reusable command. Keep prioritization and task state here; do not add automation work unless its value and owner justify it.
+
 ## 1. Establish the roadmap before planning changes
 
 Inspect the repository and existing planning material before creating or changing a roadmap:
